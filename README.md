@@ -1,2 +1,4 @@
 # Predicting-an-Overheating-Circuit-Within-Five-Seconds-using-Binary-Classification
-This project uses binary classification to predict whether a circuit will overheat in the next five seconds. 
+This project investigates how increased temperature affects the electrical behavior of an electronic circuit, with the goal of modeling key characteristics associated with overheating in electronic systems. Because true overheating can be dangerous and destructive, a controlled and safe simulation approach was used. This experiment does not induce true thermal runaway; however, it successfully models the electrical effects of elevated temperature that occur during the early stages of overheating. The project highlights the relationship between temperature, current, voltage, and power dissipation, reinforcing the importance of thermal considerations in electronic design.
+
+Overall, this simulation provides a safe and effective approximation of overheating behavior and emphasizes why temperature monitoring and thermal management are critical for protecting electronic systems from failure.
